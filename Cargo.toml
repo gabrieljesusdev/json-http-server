@@ -1,6 +1,6 @@
 [package]
 name = "json-server"
-description = "Generate a fully working HTTP server from a JSON definition — no backend code required."
+description = "Instantly mock REST APIs from a JSON file."
 version = "0.1.0"
 edition = "2024"
 
